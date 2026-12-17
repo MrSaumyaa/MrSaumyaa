@@ -19,6 +19,8 @@
 <tr>
 <td width="32%" valign="top">
 
+<div align="center"><img src="assets/profile-mascot.svg" width="220" alt="Saumya coding mascot"/></div>
+
 ## 👨‍💻 About me
 
 **Aspiring Data Analyst**
