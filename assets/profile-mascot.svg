@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" rx="30" fill="#203b5e"/>
+<circle cx="300" cy="310" r="215" fill="#087e78"/>
+<g stroke="#00e6ad" stroke-width="12" stroke-linecap="round" fill="none"><path d="M70 260h36m-50 80h65m390-100h34m-25 70h42"/><path d="M110 190l10-10 10 10-10 10zM480 390l14-14 14 14-14 14z"/></g>
+<ellipse cx="300" cy="550" rx="205" ry="22" fill="#102747"/>
+<!-- hoodie -->
+<path d="M118 520c8-118 61-180 182-180s174 62 182 180c-35 48-329 48-364 0z" fill="#152d50" stroke="#090d30" stroke-width="18"/>
+<path d="M175 385c-72-56-91-129-69-214C130 80 211 46 300 46s170 34 194 125c22 85 3 158-69 214l-34-54H209z" fill="#152c50" stroke="#080d2d" stroke-width="20"/>
+<path d="M168 195c7-76 58-117 132-117s125 41 132 117c7 83-29 155-132 155s-139-72-132-155z" fill="#d99868" stroke="#090d2e" stroke-width="18"/>
+<path d="M157 205c-3-97 47-145 143-145 91 0 146 50 143 145-28-20-49-52-57-82-53 53-129 77-229 82z" fill="#2a1b42" stroke="#090d2e" stroke-width="17"/>
+<path d="M206 241c20-20 48-20 67 0m55 0c20-20 48-20 67 0" stroke="#101033" stroke-width="15" stroke-linecap="round"/>
+<ellipse cx="239" cy="272" rx="28" ry="38" fill="#101033"/><ellipse cx="361" cy="272" rx="28" ry="38" fill="#101033"/>
+<circle cx="246" cy="260" r="10" fill="white"/><circle cx="368" cy="260" r="10" fill="white"/>
+<path d="M278 321q22 18 44 0" stroke="#101033" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M265 367l35 25 35-25" fill="#ed5b67" stroke="#090d2e" stroke-width="9"/>
+<!-- arms and laptop -->
+<path d="M146 460c-45 14-60 52-44 83 14 29 55 29 93 3l31-50m228-36c45 14 60 52 44 83-14 29-55 29-93 3l-31-50" fill="#d99868" stroke="#090d2e" stroke-width="16"/>
+<path d="M135 425q165-35 330 0l-36 144H171z" fill="#405a8a" stroke="#090d2e" stroke-width="17"/>
+<path d="M151 434h298l-31 117H182z" fill="#4bc3d9" stroke="#62e8f1" stroke-width="9"/>
+<rect x="265" y="466" width="70" height="65" rx="13" fill="#00df58"/>
+<path d="M277 467v-13a23 23 0 0 1 46 0v13" fill="none" stroke="#00df58" stroke-width="9" stroke-linecap="round"/>
+<circle cx="285" cy="496" r="6" fill="white"/><circle cx="315" cy="496" r="6" fill="white"/>
+<path d="M162 570h276" stroke="#090d2e" stroke-width="18" stroke-linecap="round"/>
+</svg>
