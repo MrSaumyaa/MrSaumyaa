@@ -59,11 +59,13 @@ Tools and technologies I have started working with:
 
 ## `03` / Featured Projects
 
-### [Excel Sales Performance Dashboard](https://github.com/MrSaumyaa/MrSaumyaa/tree/main/projects/excel-sales-performance-dashboard)
+### [Excel Sales Performance Dashboard](https://github.com/MrSaumyaa/excel-sales-performance-dashboard)
 
-An Excel portfolio project using 500 synthetic sales transactions to explore revenue, profit, regional performance, and monthly trends. The project documentation includes business questions, workbook structure, metrics, and analysis guidance.
+An Excel portfolio project using 500 synthetic sales transactions to explore revenue, profit, regional performance, and monthly trends. Includes a downloadable workbook, KPI dashboard, transaction-level data, and business analysis questions.
 
 **Tools:** Excel · SUMIF · SUMIFS · KPI reporting · Data visualization
+
+[**View project**](https://github.com/MrSaumyaa/excel-sales-performance-dashboard) · [**Download workbook**](https://github.com/MrSaumyaa/excel-sales-performance-dashboard/raw/refs/heads/main/excel_sales_dashboard_starter.xlsx)
 
 ### [CGPA Calculator — Java](https://github.com/MrSaumyaa/cgpa-calculator-java)
 
