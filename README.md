@@ -117,3 +117,11 @@ Credential ID: `CWT-2026-DA-4858` · Issued 05 December 2026
 *Learning continuously · Building consistently · Growing through data*
 
 </div>
+
+
+## Interactive Portfolio
+
+Explore my interactive developer profile and project showcase:
+
+[**Open Saumya's Portfolio →**](https://mrsaumyaa.github.io/MrSaumyaa/)
+
