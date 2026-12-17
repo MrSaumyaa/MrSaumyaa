@@ -28,10 +28,9 @@
 
 I'm an aspiring **Data Analyst** building a strong foundation in data analysis, data handling, and visualization.
 
-I’m interested in understanding datasets, finding patterns, and communicating useful insights. At this stage, I’m focused on learning by building small projects and improving my analytical workflow.
+I’m interested in understanding datasets, finding patterns, and communicating useful insights. I focus on learning by building projects and improving my analytical workflow.
 
 - **Career focus:** Data Analytics
-- **Current level:** Beginner
 - **Learning approach:** Hands-on practice and project-based learning
 - **Interests:** Data exploration · Reporting · Visualization · Problem-solving
 
@@ -76,7 +75,21 @@ A console-based Java program that calculates CGPA from marks entered for multipl
 - Calculates and displays the average grade point.
 - Practices Java fundamentals, loops, and console input.
 
-## `04` / Current Learning Roadmap
+## `04` / Certification & Internship
+
+### Data Analysis Intern — Coderware Technologies
+
+**6-month industry internship · June–December 2026**
+
+- **Performance:** Outstanding (Grade A+)
+- **Verified capstone project:** Advanced Multi-Source Data Pipeline
+- **Competencies:** Python data analytics, statistical modeling, data cleaning, and business intelligence reporting.
+
+[![Verify Coderware Certificate](https://img.shields.io/badge/Verify_Certificate-Coderware_Technologies-1f6feb?style=for-the-badge)](https://coderware.in/verify-certificate?id=CWT-2026-DA-4858&sig=3445ca7d26c7cf82)
+
+Credential ID: `CWT-2026-DA-4858` · Issued 05 December 2026
+
+## `05` / Current Learning Roadmap
 
 - [ ] Strengthen Python fundamentals for data analysis
 - [ ] Practice data cleaning and exploration with Pandas
@@ -86,7 +99,7 @@ A console-based Java program that calculates CGPA from marks entered for multipl
 - [ ] Build interactive reports with Power BI
 - [ ] Publish end-to-end analytics projects with documented insights
 
-## `05` / Connect
+## `06` / Connect
 
 <p>
   <a href="https://www.linkedin.com/in/saumya-samrutwar/">
