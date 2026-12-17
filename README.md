@@ -1,9 +1,5 @@
 <!-- Profile README for @MrSaumyaa -->
 
-<div align="center">
-  <img src="assets/profile-hero.svg" alt="Saumya Samrutwar developer-style profile banner" width="100%"/>
-</div>
-
 <h1 align="center">Saumya Samrutwar</h1>
 <h3 align="center">Aspiring Data Analyst · Python · SQL · Excel · Power BI</h3>
 
